@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[opositor-os] Fiscalização de ato público carregada. Use /opositor para abrir o caso — o master leva o vício ao órgão certo, sempre como pedido de apuração.'"
+          }
+        ]
+      }
+    ]
+  }
+}

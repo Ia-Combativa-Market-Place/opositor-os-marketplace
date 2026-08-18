@@ -1,0 +1,8 @@
+{
+  "name": "opositor-os",
+  "version": "0.1.0",
+  "description": "Fiscalização de ato público com IA, para qualquer cidadão de qualquer partido contra qualquer gestão. Do vício publicado no diário oficial à peça roteada no órgão certo — representação a Tribunal de Contas e Ministério Público, denúncia à Câmara, impugnação de edital e pedido de acesso à informação. O orquestrador identifica quem você é, qual esfera fiscaliza e leva o achado até o órgão competente, sempre como pedido de apuração e com aviso de risco de denunciação caluniosa antes de gerar qualquer peça.",
+  "author": {
+    "name": "IA Combativa"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "opositor-os-marketplace",
+  "description": "Marketplace oficial do plugin opositor-os — fiscalização de ato público com IA, para qualquer cidadão de qualquer partido contra qualquer gestão.",
+  "owner": {
+    "name": "IA Combativa"
+  },
+  "plugins": [
+    {
+      "name": "opositor-os",
+      "source": "./opositor-os",
+      "description": "Fiscalização de ato público com IA. Do vício publicado no diário oficial à peça roteada no órgão certo — representação a Tribunal de Contas e Ministério Público, denúncia à Câmara, impugnação de edital e pedido de acesso à informação. Sempre como pedido de apuração, com aviso de risco de denunciação caluniosa antes de gerar qualquer peça.",
+      "author": {
+        "name": "IA Combativa"
+      }
+    }
+  ]
+}
